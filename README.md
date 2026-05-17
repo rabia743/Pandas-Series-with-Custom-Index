@@ -1,5 +1,13 @@
-# Pandas Series with Custom Index
+# Pandas Series loc & iloc
 
-This project demonstrates how to create a Pandas Series with custom index labels using Python and Pandas.  
-It showcases structured data representation with user-defined indexing for better readability and organization.  
-Built using Python and the Pandas library.
+This project explains the difference between `loc[]` and `iloc[]` in Pandas Series.
+
+- `loc[]` works with labels and includes the last value.
+- `iloc[]` works with positions and does not include the last value.
+
+## 🚀 Technologies
+- Python
+- Pandas
+
+## 📖 Purpose
+Practice Pandas Series indexing concepts.
