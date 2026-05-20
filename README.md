@@ -1,13 +1,23 @@
-# Pandas Series loc & iloc
+## What is a DataFrame?
 
-This project explains the difference between `loc[]` and `iloc[]` in Pandas Series.
+A DataFrame is a 2-dimensional table in Pandas used to store data in rows and columns, similar to an Excel sheet or database table.
 
-- `loc[]` works with labels and includes the last value.
-- `iloc[]` works with positions and does not include the last value.
+Example:
 
-## 🚀 Technologies
-- Python
-- Pandas
+| Employee | Department |
+|----------|------------|
+| Ali      | CS         |
+| Raza     | SE         |
 
-## 📖 Purpose
-Practice Pandas Series indexing concepts.
+---
+
+## Features of DataFrame
+
+- Stores data in table format
+- Easy to read and manage data
+- Supports rows and columns
+- Custom indexing support
+- Fast data analysis
+- Easy filtering and selection
+- Can read CSV and Excel files
+- Widely used in Data Analysis and Machine Learning
